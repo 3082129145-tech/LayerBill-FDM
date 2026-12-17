@@ -1,6 +1,8 @@
 # LayerBill · 3D 打印阶梯报价指南
 
-LayerBill 已入驻[爱发电](https://afdian.com/a/layerbillfdm)，将在这里发布 3D 打印报价工具和实用算例。当前为上架准备阶段，请以正式商品页为准。
+**[在面包多购买 LayerBill 1.0 离线版 · ¥19.90](https://mbd.pub/o/bread/YZaZkp9xZg==)**　一次购买，下载 ZIP 后解压，用电脑 Edge 或 Chrome 打开 LayerBill.html。
+
+[爱发电创作主页](https://afdian.com/a/layerbillfdm)
 
 同一份 STL，客户从 1 件改成 10 件，应该给多少折扣？先把每单只发生一次的费用拆出来。
 
@@ -27,12 +29,12 @@ LayerBill 已入驻[爱发电](https://afdian.com/a/layerbillfdm)，将在这里
 3. 每件另加后处理 5 分钟和包装 1.50 元，共 4.50 元。计算时保留中间精度。
 4. 手续费占售价 3%，目标利润占售价 30%。用整单成本除以 0.67 再除以数量，单价向上取整到 0.10 元。实际费率和失败损耗请替换为自己的数据。
 
-## 软件和上线通知
+## 离线版与使用范围
 
-LayerBill 离线完整版可自填切片数据、保存订单、导出内部 CSV 和打印不含成本的客户报价单。中英双语，电脑浏览器使用，拟售价人民币 19.90 元。上架筹备中，当前没有收款入口。此仓库仅提供公开算例与教程。
+LayerBill 离线完整版可自填切片数据、保存订单、导出内部 CSV 和打印不含成本的客户报价单。中英双语，电脑浏览器使用，售价人民币 19.90 元，需手动输入切片数据，不解析 STL 或 G-code。此仓库仅提供公开算例与教程。
 
-在页面上方选择 **Watch → Custom → Releases** 订阅上架消息。欢迎在 Issues 提交计算疑问，请勿上传客户资料、未公开模型或真实订单。
+在页面上方选择 **Watch → Custom → Releases** 订阅版本消息。欢迎在 Issues 提交计算疑问，请勿上传客户资料、未公开模型或真实订单。
 
 ## English
 
-A worked FDM pricing example for a 68 g PLA stand. Setup and shipping are shared across the order. At 10 units the quote falls to CNY 24.90 per part, versus CNY 51.70 for one. The demo uses fixed assumptions. The offline edition supports editable rates, project files and printable quotes. Watch Releases for availability.
+A worked FDM pricing example for a 68 g PLA stand. Setup and shipping are shared across the order. At 10 units the quote falls to CNY 24.90 per part, versus CNY 51.70 for one. The demo uses fixed assumptions. The offline edition supports editable rates, project files and printable quotes. [Buy the offline edition for CNY 19.90](https://mbd.pub/o/bread/YZaZkp9xZg==).
