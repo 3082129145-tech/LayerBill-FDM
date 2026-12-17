@@ -1,5 +1,7 @@
 # LayerBill · 3D 打印阶梯报价指南
 
+LayerBill 已入驻[爱发电](https://afdian.com/a/layerbillfdm)，将在这里发布 3D 打印报价工具和实用算例。当前为上架准备阶段，请以正式商品页为准。
+
 同一份 STL，客户从 1 件改成 10 件，应该给多少折扣？先把每单只发生一次的费用拆出来。
 
 **[在线拖动数量，比较 1 到 50 件的报价](https://layerbill-fdm.snappy-charm-8664.chatgpt.site)**
